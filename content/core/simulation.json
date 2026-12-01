@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "category": "settings",
+  "definitions": [
+    {
+      "id": "core.settings.default",
+      "income_tax_rate": 0.08,
+      "sales_tax_rate": 0.05,
+      "property_tax_per_building": 7.0,
+      "external_power_capacity": 220.0,
+      "external_water_capacity": 220.0,
+      "external_waste_capacity": 180.0,
+      "external_service_daily_cost": 26.0,
+      "power_demand_per_resident": 1.0,
+      "water_demand_per_resident": 0.82,
+      "waste_demand_per_resident": 0.48
+    }
+  ]
+}
+

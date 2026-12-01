@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "category": "goods",
+  "definitions": [
+    {"id": "core.good.food", "name_zh": "食品", "base_price": 12.0, "daily_need_per_resident": 0.08, "local_supply_per_commercial_level": 0.7},
+    {"id": "core.good.consumer", "name_zh": "消费品", "base_price": 30.0, "daily_need_per_resident": 0.025, "local_supply_per_commercial_level": 0.18},
+    {"id": "core.good.construction", "name_zh": "建材", "base_price": 80.0, "daily_need_per_resident": 0.0, "local_supply_per_commercial_level": 0.0},
+    {"id": "core.good.services", "name_zh": "本地服务", "base_price": 20.0, "daily_need_per_resident": 0.04, "local_supply_per_commercial_level": 0.45}
+  ]
+}
+

@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "category": "buildings",
+  "definitions": [
+    {
+      "id": "core.residential.low",
+      "aliases": ["residential"],
+      "name_zh": "住宅",
+      "cost": 520.0,
+      "setback": 6.3,
+      "minimum_spacing": 5.8,
+      "residents_per_level": 16,
+      "jobs_per_level": 0,
+      "daily_upkeep": 0.55,
+      "services": {}
+    },
+    {
+      "id": "core.commercial.local",
+      "aliases": ["commercial"],
+      "name_zh": "商业",
+      "cost": 760.0,
+      "setback": 6.3,
+      "minimum_spacing": 5.8,
+      "residents_per_level": 0,
+      "jobs_per_level": 14,
+      "daily_upkeep": 0.75,
+      "services": {}
+    },
+    {
+      "id": "core.park.neighborhood",
+      "aliases": ["park"],
+      "name_zh": "社区公园",
+      "cost": 980.0,
+      "setback": 7.5,
+      "minimum_spacing": 7.2,
+      "residents_per_level": 0,
+      "jobs_per_level": 1,
+      "daily_upkeep": 13.0,
+      "park_quality": 12.0,
+      "services": {}
+    },
+    {
+      "id": "core.utility.power_substation",
+      "aliases": ["power"],
+      "name_zh": "变电站",
+      "cost": 4800.0,
+      "setback": 7.8,
+      "minimum_spacing": 8.0,
+      "residents_per_level": 0,
+      "jobs_per_level": 8,
+      "daily_upkeep": 55.0,
+      "pollution": 4.0,
+      "services": {"power": 700.0}
+    },
+    {
+      "id": "core.utility.water_station",
+      "aliases": ["water"],
+      "name_zh": "供水站",
+      "cost": 3900.0,
+      "setback": 7.8,
+      "minimum_spacing": 8.0,
+      "residents_per_level": 0,
+      "jobs_per_level": 7,
+      "daily_upkeep": 42.0,
+      "services": {"water": 700.0}
+    },
+    {
+      "id": "core.utility.waste_depot",
+      "aliases": ["waste"],
+      "name_zh": "环卫站",
+      "cost": 3300.0,
+      "setback": 8.5,
+      "minimum_spacing": 9.0,
+      "residents_per_level": 0,
+      "jobs_per_level": 9,
+      "daily_upkeep": 38.0,
+      "pollution": 7.0,
+      "services": {"waste": 600.0}
+    }
+  ]
+}
+

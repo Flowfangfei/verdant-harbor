@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "category": "roads",
+  "definitions": [
+    {
+      "id": "core.road.local_street",
+      "aliases": ["road", "local_street"],
+      "name_zh": "双向街道",
+      "cost_per_meter": 28.0,
+      "daily_upkeep_per_meter": 0.095,
+      "width": 5.2,
+      "lanes": 2,
+      "speed_kph": 40.0,
+      "sidewalk": true
+    }
+  ]
+}
+
